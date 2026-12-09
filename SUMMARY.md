@@ -1,1 +1,1 @@
-Restore XiaoAI voice input on HyperOS 4 navigation-bar double tap.
+恢复澎湃 OS 4 双击小白条唤起超级小爱语音输入，保留原有的文字输入选项。

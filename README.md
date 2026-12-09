@@ -1,22 +1,21 @@
-# XiaoaiOpt
+# XiaoaiOpt · 小爱双击语音输入
 
-XiaoaiOpt restores the Super XiaoAI voice-input option for the HyperOS 4 navigation-bar handle double-tap gesture. It preserves the text-input option and starts the original XiaoAI voice-input flow. On supported devices, the native handle glow and PowerWake ring are shown together.
+在澎湃 OS 4 的系统导航设置中恢复「超级小爱语音输入」。选中后，双击底部小白条直接进入语音输入。原有的「文字输入」选项仍可使用。支持电源键唤醒光环的设备上，小白条的扩散光效可以和光环同时播放。
 
-## Compatibility
+## 安装与使用
 
-Validated on Redmi K70 Ultra with HyperOS OS4.0.2.0.XNNCNXM, System Launcher RELEASE-8.01.02.9259, and Super XiaoAI 8.3.50.9319. Other HyperOS builds may use different internal APIs.
+1. 下载并安装本仓库发布的 APK。
+2. 在 LSPosed 中启用 XiaoaiOpt，勾选「系统桌面」和「超级小爱」，然后重启手机。
+3. 打开「设置 → 桌面 → 系统导航方式 → 双击手势提示线」，选择「超级小爱语音输入」。
 
-Requires LSPosed with modern Xposed API 102 and support for native launcher injection.
+如果要切回键盘，在同一页选择「文字输入」即可。
 
-## Setup
+## 兼容情况
 
-1. Install the APK as a regular Android app.
-2. Enable XiaoaiOpt in LSPosed.
-3. Select System Launcher (`com.miui.home`) and Super XiaoAI (`com.miui.voiceassist`) as scopes, then reboot.
-4. Open Settings > Desktop > System navigation > Double-tap gesture handle and choose Super XiaoAI voice input.
+需要支持现代 Xposed API 102 和桌面原生 Hook 的 LSPosed。
 
-Choose Text input to restore the original keyboard behavior. Before disabling the module, select Text input and reboot after disabling it.
+- 系统桌面 **8.01.02.9259**：已在 Redmi K70 Ultra 上实测，搭配澎湃 OS 4.0.2.0.XNNCNXM 和超级小爱 8.3.50.9319。
+- 系统桌面 **8.01.03.338**：有用户反馈可正常使用。
+- 系统桌面 **8.01.02.9239**：1.2.5 已加入适配，已比对桌面 APK，待真机验证。
 
-## Support
-
-Source code, downloads, and issue tracking: https://github.com/PDSB001/XiaoaiOpt
+[下载最新版](https://github.com/Xposed-Modules-Repo/io.github.pdsb001.xiaoaiopt/releases/latest) · [源码与问题反馈](https://github.com/PDSB001/XiaoaiOpt)
