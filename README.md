@@ -15,7 +15,7 @@
 需要支持现代 Xposed API 102 和桌面原生 Hook 的 LSPosed。
 
 - 系统桌面 **8.01.02.9259**：已在 Redmi K70 Ultra 上实测，搭配澎湃 OS 4.0.2.0.XNNCNXM 和超级小爱 8.3.50.9319。
-- 系统桌面 **8.01.03.338**：有用户反馈可正常使用。
+- 系统桌面 **8.01.03.338**：1.2.6 针对「双击手势提示线」中缺少语音输入选项的问题加入适配，已比对桌面 APK，待真机验证。
 - 系统桌面 **8.01.02.9239**：1.2.5 已加入适配，已比对桌面 APK，待真机验证。
 
 [下载最新版](https://github.com/Xposed-Modules-Repo/io.github.pdsb001.xiaoaiopt/releases/latest) · [源码与问题反馈](https://github.com/PDSB001/XiaoaiOpt)
